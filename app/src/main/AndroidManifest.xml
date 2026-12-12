@@ -3,6 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <application
+        android:name=".app.App"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -13,21 +14,6 @@
         android:theme="@style/Theme.TestMaster"
         tools:targetApi="31">
         <activity
-            android:name=".mvp.screens.pre_intermediate.PreIntermediateActivity"
-            android:exported="false" />
-        <activity
-            android:name=".mvp.screens.elementary.ElementaryActivity"
-            android:exported="false" />
-        <activity
-            android:name=".mvp.screens.intermediate.IntermediateActivity"
-            android:exported="false" />
-        <activity
-            android:name=".mvp.screens.upper_intermediate.UpperIntermediateActivity"
-            android:exported="false" />
-        <activity
-            android:name=".mvp.screens.category.CategoryActivity"
-            android:exported="false" />
-        <activity
             android:name=".mvp.screens.main.MainActivity"
             android:exported="true">
             <intent-filter>
@@ -36,6 +22,10 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".mvp.screens.contents.ContentsActivity" />
+        <activity android:name=".mvp.screens.test.TestActivity" />
+        <activity android:name=".mvp.screens.result.ResultActivity" />
+        <activity android:name=".mvp.screens.saved.SavedActivity" />
     </application>
 
 </manifest>

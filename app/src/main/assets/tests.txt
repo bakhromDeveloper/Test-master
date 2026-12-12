@@ -1,0 +1,487 @@
+# Format: "# Level", "## Section title", then one question per line:
+# question|correct answer|wrong|wrong|wrong|explanation
+# The correct answer is always written first; the app shuffles the options.
+
+# Elementary
+## The verb "to be"
+She ___ a doctor.|is|am|are|be|Use "is" with he, she and it.
+I ___ from Tashkent.|am|is|are|be|Use "am" with I.
+They ___ my friends.|are|is|am|be|Use "are" with we, you and they.
+___ you a student?|Are|Is|Am|Do|Questions with "you" start with "Are".
+He ___ at home now; he is at work.|isn't|aren't|am not|don't|The negative of "is" is "isn't".
+My parents ___ teachers.|are|is|am|be|"My parents" means "they", so use "are".
+___ it cold today?|Is|Are|Am|Does|Use "Is" with it.
+We ___ late. The lesson starts at nine.|aren't|isn't|am not|doesn't|The negative of "are" is "aren't".
+Where ___ your brother?|is|are|am|do|"Your brother" means "he", so use "is".
+"Are you tired?" "Yes, I ___."|am|is|are|do|The short answer with I is "Yes, I am."
+
+## Articles and plurals
+I have ___ apple in my bag.|an|a|two|any|Use "an" before a vowel sound.
+She is ___ engineer.|an|a|the|some|Jobs take a/an; "engineer" starts with a vowel sound.
+There are three ___ in the room.|children|childs|childrens|child|"Child" has the irregular plural "children".
+He has ___ dog. ___ dog is very big.|a / The|the / A|a / A|an / The|First mention takes "a", the second mention takes "the".
+Two ___ are standing near the door.|men|mans|man|mens|"Man" has the irregular plural "men".
+___ sun rises in the east.|The|A|An|Some|Use "the" for things that are unique.
+I need two ___ for the salad.|tomatoes|tomatos|tomato|tomatoe|Nouns ending in -o often take -es.
+My sister plays ___ piano very well.|the|a|an|some|Use "the" with musical instruments.
+There are a lot of ___ on the shelf.|boxes|boxs|box|boxies|Nouns ending in -x take -es.
+It's ___ hour's drive from here.|an|a|the|any|"Hour" starts with a vowel sound, so use "an".
+
+## Present Simple
+She ___ in a bank.|works|work|working|is work|Add -s for he, she and it.
+They ___ coffee in the morning.|drink|drinks|drinking|are drink|No -s with they.
+___ he like football?|Does|Do|Is|Are|Questions with he, she, it use "does".
+I ___ meat. I'm a vegetarian.|don't eat|doesn't eat|not eat|am not eat|The negative with I is "don't" + verb.
+My father ___ TV every evening.|watches|watch|watchs|watching|Verbs ending in -ch take -es.
+Where ___ you live?|do|does|are|is|Questions with you use "do".
+He ___ English at school.|studies|studys|study|studying|Consonant + y changes to -ies.
+She ___ to work by bus; she walks.|doesn't go|don't go|isn't go|not goes|The negative with she is "doesn't" + verb.
+How often ___ your sister call you?|does|do|is|are|"Your sister" means "she", so use "does".
+The shop ___ at nine o'clock every day.|opens|open|opening|are open|A regular action with "it" takes -s.
+
+## Pronouns and possessives
+This is my brother. ___ name is Ali.|His|Her|He|Him|"His" shows that something belongs to a man.
+I have a cat. ___ is black.|It|Its|Their|Them|A subject pronoun is needed: "It".
+Can you help ___? I don't understand.|me|I|my|mine|After a verb use the object pronoun "me".
+Those books are ___. We bought them yesterday.|ours|our|us|we|Without a noun after it, use "ours".
+She loves ___ children very much.|her|hers|she|him|Before a noun use "her".
+Is this pen ___?|yours|your|you|you're|Without a noun after it, use "yours".
+We invited ___ to the party.|them|they|their|theirs|After a verb use the object pronoun "them".
+The dog is eating ___ food.|its|it's|it|their|"Its" is possessive; "it's" means "it is".
+___ are my friends, Tom and Anna.|These|This|That|It|Use "these" for several people near you.
+Look at ___ bird over there!|that|these|those|it|Use "that" for one thing far from you.
+
+## There is / there are and prepositions
+___ a book on the table.|There is|There are|It is|They are|Use "there is" with a singular noun.
+___ two windows in my room.|There are|There is|They are|It is|Use "there are" with a plural noun.
+The keys are ___ the bag.|in|at|to|of|Use "in" for something inside.
+The picture is ___ the wall.|on|in|at|to|Use "on" for a surface.
+I get up ___ seven o'clock.|at|in|on|to|Use "at" with clock times.
+My birthday is ___ May.|in|at|on|to|Use "in" with months.
+We have English ___ Monday.|on|in|at|to|Use "on" with days.
+___ any milk in the fridge?|Is there|Are there|There is|Is it|"Milk" is uncountable, so the question is "Is there".
+The cat is sleeping ___ the bed, on the floor.|under|between|in|at|If it is on the floor, it is under the bed.
+The bank is ___ the post office and the cafe.|between|among|under|behind|Use "between" with two things.
+
+## Have got / has got
+I ___ two brothers.|have got|has got|am got|haves|Use "have got" with I, you, we and they.
+She ___ a new phone.|has got|have got|is got|haves got|Use "has got" with he, she and it.
+___ you got a pen?|Have|Has|Do|Are|Questions with "you" start with "Have".
+He ___ got a car. He goes by bus.|hasn't|haven't|doesn't|isn't|The negative with he is "hasn't got".
+We ___ got any homework today.|haven't|hasn't|aren't|don't|The negative with we is "haven't got".
+___ your sister got long hair?|Has|Have|Does|Is|"Your sister" means "she", so use "Has".
+They ___ a big garden.|have got|has got|are got|is got|Use "have got" with they.
+"Have you got a dog?" "No, I ___."|haven't|hasn't|don't got|am not|The short answer is "No, I haven't."
+My room ___ two windows.|has got|have got|are got|have|"My room" means "it", so use "has got".
+How many children ___ they got?|have|has|do|are|Use "have" with they.
+
+## Can and can't
+I ___ swim, but I can't dive.|can|can to|am can|cans|"Can" never changes and has no "to" after it.
+She can ___ three languages.|speak|speaks|to speak|speaking|After "can" use the base verb.
+___ you ride a bike?|Can|Do can|Are|Does|Questions start with "Can".
+He ___ come to the party. He is ill.|can't|don't can|isn't can|not can|The negative of "can" is "can't".
+"Can they play chess?" "Yes, they ___."|can|do|are|can to|The short answer repeats "can".
+Birds can ___, but penguins can't.|fly|flies|to fly|flying|After "can" use the base verb.
+I'm sorry, I ___ hear you. Please speak louder.|can't|can|am not|don't can|"Can't" means it is not possible.
+___ I open the window, please?|Can|Am|Do|Have|"Can I ...?" asks for permission.
+My little brother ___ read yet. He is only three.|can't|can|cans not|doesn't can|"Can't" shows he is not able to.
+Where ___ I buy a ticket?|can|do can|am|cans|In questions "can" comes before the subject.
+
+## Question words
+___ is your name?|What|Who|Where|When|"What" asks about a thing or a name.
+___ do you live?|Where|What|Who|When|"Where" asks about a place.
+___ is your birthday?|When|Where|Who|How|"When" asks about a time or date.
+___ is that man? He's my uncle.|Who|What|Where|When|"Who" asks about a person.
+___ old are you?|How|What|Who|When|The question about age is "How old".
+___ are you late? Because I missed the bus.|Why|When|What|Who|"Why" asks for a reason.
+___ much is this T-shirt?|How|What|Why|Who|The question about price is "How much".
+___ colour is your car?|What|Who|How|Where|Use "What" before a noun: what colour.
+___ bag is this? It's Anna's.|Whose|Who|Where|How|"Whose" asks who something belongs to.
+___ many brothers have you got?|How|What|Who|Why|The question about number is "How many".
+
+## Adverbs of frequency and word order
+I ___ get up at seven.|always|every|all days|each time|Frequency adverbs go before the main verb.
+She ___ late for school.|is never|never is|never be|isn't never|Frequency adverbs go after the verb "be".
+We ___ football on Sundays.|often play|play often|are often play|often plays|The adverb goes before the main verb.
+He ___ coffee in the evening.|never drinks|drinks never|never drink|doesn't never drink|"Never" goes before the verb, which keeps its -s.
+___ do you go to the cinema? Once a month.|How often|How many|How much|How long|"How often" asks about frequency.
+I go to the gym ___ a week.|twice|two|second|two time|"Twice" means two times.
+They ___ at home on Saturday evenings.|are usually|usually are|usually be|are usual|Frequency adverbs go after the verb "be".
+My father ___ a newspaper in the morning.|usually reads|reads usually|usually read|is usually read|The adverb goes before the main verb.
+She brushes her teeth ___ day.|every|all|each of|always|The phrase is "every day".
+I ___ tired on Monday mornings.|am sometimes|sometimes am|sometimes be|am sometime|Frequency adverbs go after the verb "be".
+
+## Like, want and would like
+I like ___ football.|playing|play|plays|to playing|After "like" use the -ing form.
+She ___ reading books.|loves|love|is love|loving|With "she" the verb takes -s.
+Would you like ___ tea?|some|a|many|few|Offers take "some".
+I ___ like a cup of coffee, please.|would|will|am|do|"Would like" is a polite way to say "want".
+He doesn't like ___ early.|getting up|get up|gets up|got up|After "like" use the -ing form.
+What would you like ___?|to drink|drink|drinking|drinks|"Would like" is followed by to + verb.
+They want ___ a new car.|to buy|buy|buying|buys|"Want" is followed by to + verb.
+Do you like ___?|swimming|swim|swims|swam|After "like" use the -ing form.
+I'd like ___ a doctor when I grow up.|to be|be|being|am|"Would like" is followed by to + verb.
+She hates ___ the dishes.|washing|wash|washes|washed|After "hate" use the -ing form.
+
+# Pre-Intermediate
+## Present Continuous or Present Simple
+Listen! Somebody ___ at the door.|is knocking|knocks|knock|are knocking|An action happening now takes the Present Continuous.
+I usually ___ tea, but today I ___ coffee.|drink / am drinking|am drinking / drink|drink / drink|drinks / am drinking|A habit takes the Present Simple; "today" takes the Continuous.
+She can't talk now. She ___ a shower.|is having|has|have|having|"Now" points to an action in progress.
+Water ___ at 100 degrees Celsius.|boils|is boiling|boil|are boiling|Facts take the Present Simple.
+What ___ you ___ at the moment?|are / doing|do / do|is / doing|do / doing|"At the moment" takes the Present Continuous.
+I ___ what you mean.|understand|am understanding|understands|understanding|State verbs like "understand" are not used in the continuous.
+They ___ a new house this year.|are building|build|builds|is building|A temporary action around now takes the Continuous.
+He ___ to the gym every Tuesday.|goes|is going|go|going|"Every Tuesday" is a habit: Present Simple.
+Look! It ___.|is snowing|snows|snow|snowing|"Look!" points to something happening now.
+This soup ___ delicious.|tastes|is tasting|taste|tasting|"Taste" as a state verb is not used in the continuous.
+
+## Past Simple
+We ___ to the cinema yesterday.|went|go|goed|gone|"Go" is irregular: go - went.
+She ___ her homework last night.|didn't do|didn't did|doesn't do|not did|The negative is "didn't" + base verb.
+___ you see Tom at the party?|Did|Do|Were|Was|Past questions use "did" + base verb.
+I ___ very tired after the trip.|was|were|did|am|The past of "am" is "was".
+They ___ a new car last month.|bought|buyed|buy|buys|"Buy" is irregular: buy - bought.
+Where ___ you born?|were|was|did|are|With "you" the past of "be" is "were".
+He ___ the window and looked out.|opened|open|opens|was open|Regular verbs take -ed.
+What time ___ the film start last night?|did|was|does|were|Past questions use "did" + base verb.
+I ___ breakfast this morning because I was late.|didn't have|didn't had|wasn't have|haven't|After "didn't" use the base verb.
+She ___ me a letter two weeks ago.|wrote|written|writed|writes|"Write" is irregular: write - wrote.
+
+## Comparatives and superlatives
+This book is ___ than that one.|more interesting|interestinger|most interesting|interesting|Long adjectives form the comparative with "more".
+Tom is ___ boy in the class.|the tallest|taller|the most tall|tallest than|Short adjectives form the superlative with "the ...-est".
+My car is ___ than yours.|faster|more fast|fastest|the faster|Short adjectives take -er.
+Today is ___ than yesterday.|hotter|hoter|more hot|the hottest|"Hot" doubles the final consonant: hotter.
+She speaks English ___ than her brother.|better|gooder|more good|best|"Well" and "good" have the comparative "better".
+This is ___ film I have ever seen.|the worst|worse|the baddest|most bad|"Bad" has the superlative "the worst".
+He is not as tall ___ his father.|as|than|like|that|The pattern is "as ... as".
+Gold is ___ expensive than silver.|more|most|much|very|Before "than" use the comparative "more".
+Which is ___: Samarkand or Bukhara?|older|oldest|more old|the oldest|Comparing two things takes the comparative.
+The exam was ___ than I expected.|easier|more easy|easyer|easiest|Adjectives ending in -y change to -ier.
+
+## The future: will and going to
+Look at those clouds! It ___ rain.|is going to|will to|going to|shall|A prediction based on what you see takes "going to".
+"The phone is ringing." "I ___ answer it."|'ll|am going to|going to|am|A decision made at the moment of speaking takes "will".
+I think she ___ the exam.|will pass|passes|is pass|passing|After "I think" use "will" for a prediction.
+We ___ visit our grandparents next weekend. We have already bought the tickets.|are going to|will to|going|shall to|A plan made before takes "going to".
+___ you help me with this bag, please?|Will|Are|Do|Going|Requests use "Will you ...?".
+He ___ be twenty next year.|will|is going|going to|shall to|A future fact takes "will".
+I promise I ___ tell anyone.|won't|don't|am not|not will|Promises use "will" or "won't".
+What ___ you ___ do after school today?|are / going to|will / going|do / going to|are / will|Asking about plans uses "be going to".
+Don't worry, I ___ late.|won't be|am not be|don't be|not be|The negative of "will" is "won't".
+The train ___ at 6.30 tomorrow morning.|leaves|leave|leaving|is leave|Timetables use the Present Simple.
+
+## Much, many, some, any
+How ___ sugar do you take in your tea?|much|many|few|lot|"Sugar" is uncountable, so use "much".
+How ___ students are there in your class?|many|much|little|lot of|"Students" is countable, so use "many".
+There isn't ___ milk in the fridge.|any|some|many|a|Negatives take "any".
+I'd like ___ water, please.|some|any|many|a|Offers and requests take "some".
+We have only ___ minutes before the bus leaves.|a few|a little|much|any|"Minutes" is countable, so use "a few".
+There is very ___ time left. Hurry up!|little|few|many|a lot|"Time" is uncountable, so use "little".
+She has ___ of friends in London.|a lot|many|much|few|The phrase is "a lot of".
+Are there ___ good restaurants near here?|any|much|a little|a|Questions usually take "any".
+I don't have ___ money with me.|much|many|few|a few|"Money" is uncountable, so use "much".
+Could I have ___ information about the course?|some|an|many|a few|"Information" is uncountable; requests take "some".
+
+## Past Continuous
+I ___ TV when you called.|was watching|am watching|were watching|watch|An action in progress in the past: was + -ing.
+They ___ football at five o'clock yesterday.|were playing|was playing|are playing|play|With "they" use "were" + -ing.
+What ___ you doing at midnight?|were|was|did|are|With "you" use "were".
+She ___ when I came in; she was reading.|wasn't sleeping|weren't sleeping|didn't sleeping|isn't sleeping|The negative with "she" is "wasn't" + -ing.
+While he ___, his phone rang.|was driving|drives|is driving|were driving|"While" + an action in progress takes the Past Continuous.
+It ___ when we left the house.|was raining|were raining|is raining|rains|With "it" use "was" + -ing.
+We ___ dinner when the lights went out.|were having|was having|have|are having|With "we" use "were" + -ing.
+I saw Tom while I ___ for the bus.|was waiting|am waiting|were waiting|wait|The longer background action takes the Past Continuous.
+___ she wearing a red dress at the party?|Was|Were|Did|Is|Questions with "she" start with "Was".
+The children ___ in the garden all afternoon yesterday.|were playing|was playing|are playing|plays|A plural subject takes "were" + -ing.
+
+## Adjectives and adverbs
+She sings ___.|beautifully|beautiful|beauty|more beautiful|An adverb describes how someone does something.
+He is a ___ driver.|careful|carefully|care|carefuly|An adjective describes a noun.
+They worked very ___.|hard|hardly|harder than|hardy|"Hard" is both an adjective and an adverb.
+You speak English very ___.|well|good|goodly|best|The adverb of "good" is "well".
+The test was ___ easy.|really|realy|reality|more real|An adverb ("really") can describe an adjective.
+He ran ___ and won the race.|fast|fastly|more fastly|rapid|"Fast" is both an adjective and an adverb.
+Please be ___. The baby is sleeping.|quiet|quietly|quite|quieter than|After "be" use an adjective.
+She looked at me ___.|angrily|angry|anger|angrier|"Looked at" is an action, so use an adverb.
+This soup smells ___.|good|well|goodly|nicely|After verbs like smell, taste and look use an adjective.
+I ___ ever go to the theatre.|hardly|hard|harder|hardest|"Hardly ever" means almost never.
+
+## Have to, must and should
+I ___ get up early tomorrow. My train leaves at six.|have to|has to|having to|am have to|With I use "have to".
+She ___ wear a uniform at work.|has to|have to|must to|is have to|With she use "has to".
+You ___ eat so much sugar. It's bad for you.|shouldn't|don't should|not should|shouldn't to|The negative of "should" is "shouldn't".
+___ I bring anything to the party?|Should|Have|Am|Ought|"Should I ...?" asks for advice.
+We ___ go to school on Sundays.|don't have to|haven't to|not have to|doesn't have to|"Don't have to" means it is not necessary.
+You ___ be quiet in the library.|must|must to|have|should to|"Must" has no "to" after it.
+Does he ___ work on Saturdays?|have to|has to|must|having to|After "does" use the base form "have to".
+I think you ___ see a doctor.|should|should to|must to|have|"Should" gives advice and has no "to".
+Yesterday I ___ work late.|had to|must|have to|should to|The past of "must" and "have to" is "had to".
+You ___ touch that. It's very hot!|mustn't|don't have to|haven't to|not must|"Mustn't" means do not do it.
+
+## Prepositions of movement and place
+She walked ___ the room and sat down.|into|at|on|between|"Into" shows movement to the inside.
+The cat jumped ___ the table.|onto|at|in|to on|"Onto" shows movement to a surface.
+We drove ___ the tunnel.|through|above|onto|among|"Through" means from one end to the other inside something.
+He is waiting ___ the bus stop.|at|in|on|to|Use "at" for a point like a bus stop.
+They walked ___ the bridge.|across|into|at|among|"Across" means from one side to the other.
+I'm going ___ the dentist's this afternoon.|to|at|in|on|"Go to" a place.
+She took the book ___ of her bag.|out|off|away|from|The phrase is "out of".
+The plane flew ___ the clouds.|above|on|at|onto|"Above" means higher than.
+He got ___ the bus at the last stop.|off|out|away|of|You get on and off a bus.
+There is a bank ___ to the supermarket.|next|near|close by|beside|The phrase is "next to".
+
+## Present Perfect: the basics
+I ___ my keys. I can't find them.|have lost|has lost|am lost|losing|Present Perfect: have + past participle.
+She ___ to London twice.|has been|have been|is been|was been|With she use "has" + past participle.
+___ you ever seen a whale?|Have|Has|Did|Are|Questions with "you" start with "Have".
+We ___ finished yet.|haven't|hasn't|didn't|aren't|The negative with we is "haven't".
+He has ___ his homework already.|done|did|do|doing|After "has" use the past participle.
+I have lived here ___ five years.|for|since|ago|during|"For" goes with a period of time.
+She has worked here ___ 2019.|since|for|ago|in|"Since" goes with a starting point.
+They have ___ arrived.|just|yet|ago|still|"Just" means a moment ago.
+Have you done the shopping ___?|yet|ever|since|ago|"Yet" goes at the end of questions.
+I ___ never eaten Japanese food.|have|has|am|did|With I use "have".
+
+# Intermediate
+## Present Perfect or Past Simple
+I ___ never ___ to Paris.|have / been|did / go|was / been|have / went|Life experience takes the Present Perfect: have been.
+She ___ here since 2015.|has lived|lives|lived|is living|"Since" with an action that continues takes the Present Perfect.
+We ___ that film last week.|saw|have seen|seen|see|A finished time ("last week") takes the Past Simple.
+___ you ever ___ sushi?|Have / eaten|Has / eaten|Have / ate|Do / eaten|"Ever" asks about experience: Have you ever + past participle.
+He ___ his keys. He can't get into the house.|has lost|loses|is lost|have lost|A past action with a result now takes the Present Perfect.
+I ___ my homework yet.|haven't finished|didn't finished|don't finish|haven't finish|"Yet" goes with the Present Perfect.
+When ___ you ___ this car?|did / buy|have / bought|do / bought|did / bought|Questions with "when" about the past take the Past Simple.
+They ___ married for ten years, and they are still very happy.|have been|were|are|has been|"For" with a situation that continues takes the Present Perfect.
+I ___ him two days ago.|met|have met|meet|have meet|"Ago" takes the Past Simple.
+She has ___ arrived. She's in the hall.|just|yet|ago|since|"Just" means a very short time ago.
+
+## Modal verbs
+You ___ smoke here. It's forbidden.|mustn't|don't have to|needn't|might not|"Mustn't" means it is not allowed.
+You ___ wear a suit; jeans are fine.|don't have to|mustn't|can't|may not|"Don't have to" means it is not necessary.
+___ I use your phone, please?|May|Must|Should|Would|"May I ...?" asks for permission.
+She ___ speak three languages when she was ten.|could|can|may|must|"Could" is the past of "can" for ability.
+You look tired. You ___ go to bed early.|should|must not|can't|might not|"Should" gives advice.
+He ___ be at home. His car isn't there.|can't|mustn't|shouldn't|doesn't have to|"Can't" means you are sure something is not true.
+It ___ rain later, so take an umbrella.|might|must to|can to|should to|"Might" means it is possible.
+Students ___ hand in their work by Friday. It's the rule.|must|might|could|would|"Must" expresses obligation.
+I ___ swim when I was five, but now I can.|couldn't|can't|mustn't|shouldn't|"Couldn't" is past inability.
+That ___ be Anna at the door. She said she would come at six.|must|can't|mustn't|shouldn't to|"Must" means you are sure something is true.
+
+## The passive
+English ___ all over the world.|is spoken|speaks|is speaking|spoke|Present passive: is + past participle.
+This house ___ in 1920.|was built|built|is built|was build|Past passive: was + past participle.
+The letters ___ every morning.|are delivered|is delivered|deliver|are delivering|A plural subject takes "are" + past participle.
+The window ___ by the children yesterday.|was broken|broke|was broke|is broken|Past passive with the participle "broken".
+A new bridge ___ at the moment.|is being built|is building|builds|was built|Present continuous passive: is being + past participle.
+The thief ___ yet.|hasn't been caught|hasn't caught|wasn't catch|didn't caught|Present perfect passive: has been + past participle.
+Cars ___ in this factory.|are made|make|are making|is made|The cars do not act, so use the passive: are made.
+The report will ___ tomorrow.|be finished|finished|is finished|been finished|Future passive: will be + past participle.
+"Hamlet" ___ by Shakespeare.|was written|wrote|is wrote|was wrote|Past passive with the participle "written".
+The room must ___ before the guests arrive.|be cleaned|cleaned|is cleaned|been cleaned|After a modal the passive is "be" + past participle.
+
+## First and second conditionals
+If it rains tomorrow, we ___ at home.|will stay|stay|would stay|stayed|First conditional: if + present, will + verb.
+If I ___ you, I would accept the offer.|were|am|will be|would be|Second conditional: if + past ("were"), would + verb.
+She will be angry if you ___ late.|are|will be|would be|were|After "if" use the present, not "will".
+If I had more money, I ___ a new car.|would buy|will buy|buy|bought|An unreal present situation takes "would" + verb.
+Unless you hurry, you ___ the train.|will miss|miss|would miss|missed|"Unless" means "if not"; the result takes "will".
+What would you do if you ___ a million dollars?|won|win|will win|would win|Second conditional: if + past simple.
+If you heat ice, it ___.|melts|will melted|would melt|melted|Zero conditional for facts: present + present.
+I'll call you as soon as I ___.|arrive|will arrive|would arrive|arrived|After "as soon as" use the present for the future.
+If he ___ harder, he would pass the exam.|studied|studies|will study|would study|Second conditional: if + past simple.
+If we ___ now, we'll catch the bus.|leave|will leave|left|would leave|First conditional: if + present.
+
+## Gerund or infinitive
+I enjoy ___ books in the evening.|reading|to read|read|to reading|"Enjoy" is followed by the -ing form.
+She decided ___ a new job.|to look for|looking for|look for|to looking for|"Decide" is followed by to + verb.
+He is good at ___ chess.|playing|to play|play|played|After a preposition use the -ing form.
+We hope ___ you soon.|to see|seeing|see|to seeing|"Hope" is followed by to + verb.
+Would you mind ___ the window?|opening|to open|open|opened|"Mind" is followed by the -ing form.
+I'm looking forward to ___ you.|meeting|meet|to meet|met|"Look forward to" is followed by the -ing form.
+They want ___ to the concert.|to go|going|go|to going|"Want" is followed by to + verb.
+He gave up ___ last year.|smoking|to smoke|smoke|smoked|"Give up" is followed by the -ing form.
+It's not easy ___ a foreign language.|to learn|learn|learned|to learning|After "it's + adjective" use to + verb.
+My parents let me ___ out late on Saturdays.|stay|to stay|staying|stayed|"Let" is followed by the verb without "to".
+
+## Used to, would and be used to
+I ___ play tennis when I was young.|used to|use to|am used to|was used to|"Used to" + verb describes a past habit.
+She didn't ___ like vegetables.|use to|used to|using to|uses to|After "didn't" the form is "use to".
+Did you ___ live in Samarkand?|use to|used to|using to|uses to|After "did" the form is "use to".
+He ___ smoke, but he stopped last year.|used to|use to|is used to|would to|A past habit that has ended: "used to".
+I'm not used to ___ up so early.|getting|get|got|gets|"Be used to" is followed by the -ing form.
+There ___ be a cinema here.|used to|use to|was used to|is used to|"Used to" also describes past states.
+When we were children, we ___ go fishing every summer.|would|will|were|use|"Would" + verb describes repeated past actions.
+She is getting used to ___ on the left.|driving|drive|drove|drives|"Get used to" is followed by the -ing form.
+We ___ have a car, but now we have two.|didn't use to|don't used to|weren't use to|not used to|The negative is "didn't use to".
+It took me a month to get used ___ the new job.|to|with|for|at|The phrase is "get used to".
+
+## Question tags
+You are a student, ___?|aren't you|are you|don't you|isn't it|A positive sentence takes a negative tag with the same verb.
+She doesn't like coffee, ___?|does she|doesn't she|is she|do she|A negative sentence takes a positive tag.
+They went home, ___?|didn't they|did they|weren't they|don't they|The Past Simple takes the tag "didn't".
+He can swim, ___?|can't he|can he|doesn't he|isn't he|The tag repeats the modal: can - can't.
+It's cold today, ___?|isn't it|is it|doesn't it|aren't it|"It is" takes the tag "isn't it".
+You haven't seen my keys, ___?|have you|haven't you|did you|do you|A negative sentence takes a positive tag.
+Let's go out, ___?|shall we|will we|don't we|let us|"Let's" takes the tag "shall we".
+I'm late, ___?|aren't I|am not I|amn't I|isn't I|"I am" takes the tag "aren't I".
+We won't be late, ___?|will we|won't we|do we|are we|"Won't" takes the positive tag "will".
+Open the door, ___?|will you|do you|are you|don't you|An order takes the tag "will you".
+
+## So, such, too and enough
+It was ___ a good film that I saw it twice.|such|so|too|enough|"Such" goes before a/an + adjective + noun.
+The soup is ___ hot to eat.|too|such|enough|very much|"Too" + adjective + to means more than is good.
+She is ___ tired that she can't walk.|so|such|too|enough|"So" + adjective + that.
+He isn't old ___ to drive.|enough|too|so|such|"Enough" goes after an adjective.
+We don't have ___ money to buy it.|enough|too|so|such a|"Enough" goes before a noun.
+It was ___ cold that the lake froze.|so|such|too|enough|"So" + adjective + that.
+They are ___ nice people.|such|so|too|enough|"Such" goes before an adjective + noun.
+There were ___ many people that we couldn't get in.|so|such|too|enough|Use "so" before "many" and "much".
+This bag is ___ heavy for me to carry.|too|enough|such|so|"Too" + adjective + for someone + to.
+Is the room warm ___ for you?|enough|too|so|such|"Enough" goes after an adjective.
+
+## Phrasal verbs
+Please ___ your shoes before you come in.|take off|put off|get off|turn off|"Take off" means remove clothes or shoes.
+Can you ___ the TV? It's too loud.|turn down|turn on|put down|take down|"Turn down" means make quieter.
+I ___ at seven every morning.|get up|get on|get out|get off|"Get up" means leave your bed.
+She ___ smoking two years ago.|gave up|gave in|gave out|gave away|"Give up" means stop doing something.
+We've ___ of milk. Can you buy some?|run out|run away|run over|run off|"Run out of" means have none left.
+I'm ___ my keys. Have you seen them?|looking for|looking at|looking after|looking up|"Look for" means try to find.
+The meeting was ___ until next week.|put off|put on|put out|put up|"Put off" means move to a later time.
+He ___ his father; they have the same eyes.|takes after|takes off|takes up|takes over|"Take after" means look or be like a parent.
+Could you ___ my cat while I'm away?|look after|look for|look up|look into|"Look after" means take care of.
+The plane ___ at 9.15.|took off|took up|took out|took over|"Take off" means leave the ground.
+
+## Articles: special cases
+She plays ___ tennis every weekend.|- (no article)|the|a|an|Sports take no article.
+___ Amazon is the longest river in South America.|The|A|An|- (no article)|Rivers take "the".
+He goes to ___ work by bus.|- (no article)|the|a|an|"Go to work" has no article.
+I saw ___ interesting film last night.|an|a|the|- (no article)|First mention, vowel sound: "an".
+___ life is not always easy.|- (no article)|The|A|An|Abstract nouns in general take no article.
+We had ___ dinner at eight.|- (no article)|the|a|an|Meals usually take no article.
+She is ___ best student in the class.|the|a|an|- (no article)|Superlatives take "the".
+They live in ___ United States.|the|a|an|- (no article)|Country names with "States" or "Kingdom" take "the".
+What ___ beautiful day!|a|the|an|- (no article)|Exclamations with a singular countable noun take a/an.
+___ Mount Everest is the highest mountain in the world.|- (no article)|The|A|An|Single mountains take no article.
+
+# Upper-Intermediate
+## Past Perfect and narrative tenses
+When we arrived at the station, the train ___.|had already left|has already left|already leaves|was already leave|An action before another past action takes the Past Perfect.
+I ___ dinner when the phone rang.|was cooking|am cooking|have cooked|cook|An action in progress in the past takes the Past Continuous.
+She was tired because she ___ all day.|had been working|has been working|is working|works|A long action before a past moment takes the Past Perfect Continuous.
+After he ___ his work, he went home.|had finished|has finished|finishes|was finishing|The earlier of two past actions takes the Past Perfect.
+While they ___ TV, someone knocked at the door.|were watching|are watching|have watched|had watch|"While" + an action in progress takes the Past Continuous.
+I had never ___ such a beautiful place before that trip.|seen|saw|see|seeing|After "had" use the past participle.
+By the time she was thirty, she ___ three books.|had written|has written|writes|was writing|"By the time" + past takes the Past Perfect.
+He told me he ___ the film before.|had seen|has seen|sees|is seeing|After a past reporting verb the earlier action takes the Past Perfect.
+It ___ for hours, so the streets were wet.|had been raining|has been raining|is raining|rains|A long earlier action with a past result takes the Past Perfect Continuous.
+As soon as I ___ the door, I realised something was wrong.|opened|open|have opened|was open|Two actions one right after the other both take the Past Simple.
+
+## Reported speech
+"I am tired," she said. - She said that she ___ tired.|was|is|were|has been|"Am" moves back to "was".
+"I will call you," he said. - He said he ___ call me.|would|will|can|shall|"Will" moves back to "would".
+"Where do you live?" she asked. - She asked me where I ___.|lived|do live|did I live|am living|Reported questions use statement word order and a past tense.
+"Don't open the window," the teacher said. - The teacher told us ___ the window.|not to open|to not opening|don't open|not open|A negative order becomes "not to" + verb.
+"I have finished," he said. - He said he ___.|had finished|has finished|finishes|have finished|The Present Perfect moves back to the Past Perfect.
+"Can you swim?" he asked me. - He asked me ___ I could swim.|if|that|what|do|Yes/no questions are reported with "if".
+"We saw the film yesterday," they said. - They said they had seen the film ___.|the day before|yesterday|tomorrow|the next day|"Yesterday" changes to "the day before".
+"Please sit down," she said. - She asked me ___.|to sit down|sit down|sitting down|sat down|A request becomes "asked" + person + to + verb.
+"I must go," he said. - He said he ___ go.|had to|must to|has to|have to|"Must" usually changes to "had to".
+She ___ me that she was busy.|told|said|spoke|talked|"Tell" takes a person as its object; "say" does not.
+
+## Third and mixed conditionals
+If I had known about the meeting, I ___.|would have come|would come|will come|had come|Third conditional: if + past perfect, would have + participle.
+If she ___ harder, she would have passed.|had studied|studied|would study|has studied|The if-clause of the third conditional takes the Past Perfect.
+We wouldn't have got lost if we ___ a map.|had taken|took|would take|have taken|An unreal past condition takes the Past Perfect.
+If I had gone to bed earlier, I ___ so tired now.|wouldn't be|won't be|wouldn't have|am not|Mixed conditional: a past condition with a present result takes "would" + verb.
+If he ___ so lazy, he would have finished the project last week.|weren't|isn't|wouldn't be|hadn't|Mixed conditional: a permanent state takes the past simple "weren't".
+I ___ you if I had seen you.|would have greeted|would greet|will greet|had greeted|The result of the third conditional is "would have" + participle.
+___ I known the truth, I would have told you.|Had|If|Have|Would|Inversion: "Had I known" means "If I had known".
+If they had left on time, they ___ the plane.|wouldn't have missed|wouldn't miss|won't miss|didn't miss|An unreal past result takes "wouldn't have" + participle.
+She would have called if she ___ her phone.|hadn't lost|didn't lose|wouldn't lose|hasn't lost|The if-clause takes the Past Perfect.
+If I ___ you, I would have apologised.|had been|am|will be|would be|An unreal past condition takes the Past Perfect.
+
+## Relative clauses
+The man ___ lives next door is a doctor.|who|which|whose|whom|Use "who" for people as the subject.
+This is the book ___ I told you about.|which|who|whose|where|Use "which" for things.
+That's the woman ___ son won the prize.|whose|who|which|whom|"Whose" shows possession.
+The hotel ___ we stayed was very nice.|where|which|who|whose|Use "where" for places when no preposition follows.
+I remember the day ___ we first met.|when|where|which|who|Use "when" for times.
+My brother, ___ lives in London, is a lawyer.|who|that|which|whose|In a non-defining clause for a person use "who", not "that".
+The film ___ we saw last night was boring.|that|who|whose|where|Use "that" or "which" for things.
+She is the person to ___ I gave the letter.|whom|who|which|that|After a preposition use "whom" for people.
+He passed the exam, ___ surprised everyone.|which|that|what|who|"Which" can refer to the whole previous clause.
+I don't understand ___ you mean.|what|which|that|who|"What" means "the thing that".
+
+## Wishes, inversion and advanced structures
+I wish I ___ more time.|had|have|will have|would have|A wish about the present takes the past simple.
+I wish I ___ that yesterday.|hadn't said|didn't say|wouldn't say|haven't said|A regret about the past takes the Past Perfect.
+It's time we ___ home.|went|go|will go|going|"It's time" + subject takes the past simple.
+Never ___ such a beautiful sunset.|have I seen|I have seen|I saw|did I saw|After "never" at the start, the subject and auxiliary are inverted.
+I'd rather you ___ here.|didn't smoke|don't smoke|not smoke|won't smoke|"I'd rather you" takes the past simple.
+Not only ___ late, but he also forgot the documents.|did he arrive|he arrived|he did arrive|arrived he|"Not only" at the start is followed by inversion.
+I had my car ___ yesterday.|repaired|repair|repairing|to repair|"Have something done" takes the past participle.
+Hardly ___ the house when it started to rain.|had we left|we had left|we left|have we left|"Hardly" at the start is followed by inverted Past Perfect.
+He speaks as if he ___ everything.|knew|will know|has know|knowing|"As if" for something unreal takes the past simple.
+No sooner had she sat down ___ the phone rang.|than|when|then|that|The pattern is "no sooner ... than".
+
+## Future Continuous and Future Perfect
+This time tomorrow I ___ on the beach.|will be lying|will have lain|am lying|lie|An action in progress at a future moment: will be + -ing.
+By next June she ___ her studies.|will have finished|will be finishing|finishes|has finished|An action completed before a future time: will have + participle.
+Don't call at eight. We ___ dinner then.|will be having|will have had|have|had|In progress at a future time: will be + -ing.
+By the time you arrive, I ___ the report.|will have written|will be writing|write|am writing|"By the time" + present takes the Future Perfect.
+At ten o'clock tomorrow he ___ an exam.|will be taking|will have taken|has taken|took|In progress at a future time: will be + -ing.
+By 2030 they ___ here for twenty years.|will have lived|will live|are living|lived|"By" + a future date with "for" takes the Future Perfect.
+I ___ you as soon as I get there.|will call|will have called|call|am calling|A single future action after "as soon as" takes "will".
+___ you be using the car this evening?|Will|Do|Are|Have|The Future Continuous question starts with "Will".
+By the end of the month we ___ all the money.|will have spent|will be spending|spend|are spending|Completed before a future time: will have + participle.
+She ___ when you get home, so be quiet.|will be sleeping|will have slept|sleeps|slept|In progress at a future moment: will be + -ing.
+
+## Modals of deduction about the past
+He isn't here. He ___ have missed the bus.|must|can|has to|ought|"Must have" means you are almost sure it happened.
+She ___ have seen us; she didn't even look this way.|can't|mustn't|shouldn't|needn't|"Can't have" means you are sure it did not happen.
+I ___ have left my keys at the office, but I'm not sure.|might|must|can't|needn't|"Might have" means it is possible.
+You ___ have told me earlier! Now it's too late.|should|must|can't|might not|"Should have" criticises something that was not done.
+They ___ have gone to bed; the lights are off.|must|can't|shouldn't|needn't|"Must have" is a logical conclusion.
+You ___ have bought milk; we already had two bottles.|needn't|mustn't|can't|couldn't|"Needn't have" means it was done but was not necessary.
+He ___ have forgotten about the meeting; let's phone him.|may|mustn't|shouldn't|needn't|"May have" means it is possible.
+I ___ have helped you if you had asked.|would|must|can|will|An unreal past result: would have + participle.
+She ___ have been at home; nobody answered and her car was gone.|can't|must|should|needn't|"Can't have" means it is impossible that it was true.
+It ___ have rained last night; the ground is wet.|must|can't|shouldn't|needn't|"Must have" is a conclusion from evidence.
+
+## Linking words
+___ it was raining, we went for a walk.|Although|Despite|However|Because|"Although" is followed by a clause.
+We stayed at home ___ the bad weather.|because of|because|although|in spite|"Because of" is followed by a noun.
+___ of the rain, the match continued.|In spite|Despite|Although|However|The phrase is "in spite of".
+She studied hard; ___, she failed the exam.|however|although|despite|because|"However" contrasts two sentences.
+He left early ___ he could catch the train.|so that|in order|because of|despite|"So that" introduces a purpose clause.
+I'll take an umbrella ___ it rains.|in case|unless|although|despite|"In case" means because something might happen.
+___ being tired, he finished the work.|Despite|Although|However|Because|"Despite" is followed by a noun or -ing form.
+She speaks French, ___ her brother speaks German.|whereas|despite|because|unless|"Whereas" contrasts two facts.
+You can borrow my car ___ you drive carefully.|as long as|unless|although|despite|"As long as" means only if.
+He was ill; ___, he couldn't come.|therefore|however|although|despite|"Therefore" introduces a result.
+
+## Verbs and adjectives with prepositions
+She is very good ___ maths.|at|in|on|for|The phrase is "good at".
+I'm interested ___ history.|in|on|at|for|The phrase is "interested in".
+He apologised ___ being late.|for|about|of|at|You "apologise for" something.
+It depends ___ the weather.|on|of|from|at|The verb is "depend on".
+She is afraid ___ spiders.|of|from|at|about|The phrase is "afraid of".
+We are looking forward ___ the holidays.|to|for|at|on|The phrase is "look forward to".
+He succeeded ___ passing the exam.|in|at|on|to|You "succeed in" doing something.
+I'm tired ___ waiting.|of|from|with|at|"Tired of" means bored with.
+They congratulated me ___ my success.|on|with|for|at|You "congratulate someone on" something.
+This song reminds me ___ my childhood.|of|about|on|to|"Remind someone of" means make them think of.
+
+## Causatives and advanced passives
+I ___ my hair cut yesterday.|had|was|made|did|"Have something done" means someone does it for you.
+She is having her house ___.|painted|paint|painting|to paint|"Have something" + past participle.
+He is said ___ very rich.|to be|being|be|that is|"Is said" is followed by to + verb.
+We got the car ___ before the trip.|serviced|service|servicing|to service|"Get something" + past participle.
+The thief is believed ___ the country.|to have left|to leaving|have left|leaving|An earlier action takes "to have" + participle.
+I'll have the report ___ to you tomorrow.|sent|send|sending|to send|"Have something" + past participle.
+It ___ that the company will close.|is expected|expects|is expecting|expected|Impersonal passive: it is expected that.
+She made me ___ the whole story again.|tell|to tell|telling|told|Active "make someone" takes the verb without "to".
+I was made ___ for two hours.|to wait|wait|waiting|waited|Passive "be made" takes to + verb.
+He let his son ___ the car.|drive|to drive|driving|drove|"Let someone" takes the verb without "to".

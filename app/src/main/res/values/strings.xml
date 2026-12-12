@@ -1,3 +1,73 @@
 <resources>
-    <string name="app_name">Test master</string>
+    <string name="app_name">Test Master</string>
+    <string name="tagline">English grammar, step by step</string>
+
+    <string name="fraction">%1$d / %2$d</string>
+    <string name="percent">%d%%</string>
+    <string name="sections">Sections</string>
+    <string name="correct">Correct</string>
+    <string name="wrong">Wrong</string>
+    <string name="skipped">Skipped</string>
+    <string name="accuracy_line">Accuracy %1$d%% · answered %2$d of %3$d questions</string>
+    <string name="next_up">Next up</string>
+    <string name="section_title">%1$d. %2$s</string>
+    <string name="start_test">Start</string>
+    <string name="continue_test">Continue</string>
+    <string name="all_done">All sections passed</string>
+    <string name="all_done_hint">You can repeat any section from the contents.</string>
+    <string name="repeat_last">Repeat the last section</string>
+    <string name="contents">Contents</string>
+    <string name="contents_hint">All sections, from simple to hard</string>
+    <string name="saved">Saved questions</string>
+    <string name="mistakes">Mistakes</string>
+    <string name="reset">Reset progress</string>
+    <string name="reset_title">Reset progress?</string>
+    <string name="reset_text">All results, saved questions and unlocked sections will be cleared.</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="locked_hint">Pass section %d to unlock</string>
+    <string name="questions_count">%d questions</string>
+    <string name="best_passed">Passed · best %1$d / %2$d</string>
+    <string name="best_not_passed">Best %1$d / %2$d · %3$d needed</string>
+
+    <string name="option">%1$s.  %2$s</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="finish">Finish</string>
+    <string name="verdict_correct">Correct</string>
+    <string name="verdict_wrong">Not quite</string>
+    <string name="save_question">Save this question</string>
+    <string name="back">Back</string>
+    <string name="mistakes_practice">Mistakes practice</string>
+    <string name="leave_title">Leave the test?</string>
+    <string name="leave_text">This attempt will not count. Answers you have already given stay in your statistics.</string>
+    <string name="leave">Leave</string>
+    <string name="stay">Stay</string>
+
+    <string name="section_passed">Section passed</string>
+    <string name="section_failed">Not passed yet</string>
+    <string name="unlocked">Unlocked: %1$d. %2$s</string>
+    <string name="passed_again">The next section is already open.</string>
+    <string name="course_finished">That was the last section. Well done!</string>
+    <string name="need_to_pass">You need %1$d of %2$d to open the next section.</string>
+    <string name="next_section">Next section</string>
+    <string name="try_again">Try again</string>
+    <string name="done">Done</string>
+    <string name="close">Close</string>
+    <string name="practice_done">Practice finished</string>
+    <string name="practice_again">Practise the rest</string>
+    <string name="no_mistakes_left">No mistakes left. Great work!</string>
+    <string name="mistakes_left">%d questions are still in your mistakes list.</string>
+
+    <string name="answer_line">Answer: %s</string>
+    <string name="remove">Remove</string>
+    <string name="practise_mistakes">Practise these questions</string>
+    <string name="empty_saved">Nothing saved yet.\nTap the bookmark during a test to keep a question here.</string>
+    <string name="empty_mistakes">No mistakes to work on.\nQuestions you answer wrongly appear here.</string>
+    <string name="locked">Locked</string>
+    <string name="streak_line">Day streak: %1$d · answered today: %2$d</string>
+    <string name="review_answers">Review answers</string>
+    <string name="your_answers">Your answers</string>
+    <string name="your_answer">Your answer: %s</string>
+    <string name="your_skipped">Skipped</string>
 </resources>

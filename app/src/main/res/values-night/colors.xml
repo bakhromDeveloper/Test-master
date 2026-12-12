@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#11131C</color>
+    <color name="card">#1C1F2C</color>
+    <color name="primary">#8C9EFF</color>
+    <color name="on_primary">#0B1657</color>
+    <color name="primary_container">#283474</color>
+    <color name="on_primary_container">#E3E8FF</color>
+    <color name="text_primary">#ECEEF7</color>
+    <color name="text_secondary">#A2A8C0</color>
+    <color name="outline">#33384C</color>
+    <color name="correct">#3DBE7B</color>
+    <color name="wrong">#F0635D</color>
+    <color name="skipped">#E5B040</color>
+    <color name="locked">#555B73</color>
+</resources>

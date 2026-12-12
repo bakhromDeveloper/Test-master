@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "uz.bahrom.testmaster"
+    namespace = "uz.bakhrom.testmaster"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "uz.bahrom.testmaster"
+        applicationId = "uz.bakhrom.testmaster"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
